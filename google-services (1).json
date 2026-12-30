@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "499503153278",
+    "project_id": "omanparking-64bda",
+    "storage_bucket": "omanparking-64bda.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:499503153278:android:a868a3d8ae991ace9b582f",
+        "android_client_info": {
+          "package_name": "com.example.omanparking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9owc20Y3BLx3svH1w25QZp10sFpN6lxo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
